@@ -1,6 +1,8 @@
 # Message DApp – Ethereum Sepolia
 
-A tiny decentralised app (DApp) that stores **one public message** on the **Ethereum Sepolia testnet** using a Solidity smart contract. Anyone can read the message, and anyone with a wallet can replace it.
+**A public noticeboard that no one owns.** There's one message pinned here. Anyone in the world can read it, and anyone can replace it with their own. It isn't stored by a company: it's kept on the Ethereum blockchain, a shared record copied across thousands of computers, so nobody can secretly edit or delete it.
+
+In technical terms: a decentralised app (DApp) that stores one public message in a Solidity smart contract on the Ethereum Sepolia testnet. The page explains every technical term in plain language, so people new to blockchain can use it too.
 
 **Live app:** https://message-dapp-aryan-3daf.vercel.app/
 
@@ -8,15 +10,14 @@ A tiny decentralised app (DApp) that stores **one public message** on the **Ethe
 
 ## How to use it
 
-**Reading the message** needs nothing: open the app and the current message loads automatically. Click **Get Message** to refresh it.
+**Reading the message** needs nothing: open the app and the current message loads automatically. Click **Refresh** to check for a newer one.
 
-**Writing a new message** needs a wallet:
+**Posting a new message** needs a free crypto wallet:
 
 1. Install the [MetaMask](https://metamask.io/download/) browser extension.
-2. Switch MetaMask to the **Sepolia** test network. If you're on another network, the app shows a **Switch to Sepolia** button.
-3. Get free test ETH from a [Sepolia faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) to pay the gas fee.
-4. Click **Connect MetaMask**.
-5. Type a message, click **Set Message**, and confirm in MetaMask. The app shows when the transaction is pending and when it's confirmed.
+2. Click **Connect wallet (MetaMask)**. If MetaMask is on another network, the app shows a **Switch to Sepolia** button.
+3. Get free test ETH from a [Sepolia faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) to pay the small network fee (gas).
+4. Type a message, click **Post message**, and click **Confirm** in MetaMask. The app tells you when it's being saved and when it's done.
 
 Test ETH has no real value, so trying it costs nothing.
 

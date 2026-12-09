@@ -99,26 +99,69 @@ h2 {
   border-radius: 999px;
 }
 
-/* ---------- How-to (click to open) ---------- */
-.how-to {
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 12px 0;
-  margin-bottom: 16px;
+/* ---------- Intro card ---------- */
+.eyebrow {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
-.how-to summary {
-  cursor: pointer;
-  font-weight: 600;
+.hero .small {
+  margin: 0;
 }
 
-.how-to ol {
-  margin: 12px 0 0;
+/* ---------- Numbered lists (how it works, steps) ---------- */
+.flow,
+.steps {
+  margin: 0 0 12px;
   padding-left: 22px;
 }
 
-.how-to li {
-  margin-bottom: 6px;
+.flow li,
+.steps li {
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+
+.flow li::marker,
+.steps li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ---------- Glossary ---------- */
+.glossary {
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.glossary div {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.glossary div:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.glossary dt {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.glossary dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ---------- Footer card ---------- */
+.footer h2 {
+  font-size: 1rem;
 }
 
 .links {
@@ -217,6 +260,17 @@ h2 {
 .note {
   margin: 0;
   color: var(--muted);
+}
+
+.note + .btn {
+  margin-top: 14px;
+}
+
+.note-safety {
+  background: var(--warning-bg);
+  color: var(--text);
+  padding: 12px 16px;
+  border-radius: 10px;
 }
 
 .note-warning {
