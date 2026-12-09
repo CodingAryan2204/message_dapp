@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('shows the title and the install-MetaMask note when there is no wallet', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /message dapp/i })).toBeInTheDocument();
+  expect(screen.getByText(/install metamask/i)).toBeInTheDocument();
 });
