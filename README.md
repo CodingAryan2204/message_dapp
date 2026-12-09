@@ -33,7 +33,8 @@ Test ETH has no real value, so trying it costs nothing.
 ## The contract
 
 - **Network:** Ethereum Sepolia testnet (chain ID 11155111)
-- **Address:** [`0x7a20499Bf43500B9C32F5a6cbDa7335013Fe124e`](https://sepolia.etherscan.io/address/0x7a20499Bf43500B9C32F5a6cbDa7335013Fe124e)
+- **Address:** `0x7a20499Bf43500B9C32F5a6cbDa7335013Fe124e`
+- **View it on:** [Etherscan](https://sepolia.etherscan.io/address/0x7a20499Bf43500B9C32F5a6cbDa7335013Fe124e) or [Blockscout](https://eth-sepolia.blockscout.com/address/0x7a20499Bf43500B9C32F5a6cbDa7335013Fe124e) (lighter and often faster)
 - **Source:** [`message-dapp/contracts/message.sol`](message-dapp/contracts/message.sol)
 
 It has two functions:

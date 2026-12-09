@@ -16,6 +16,7 @@ const PUBLIC_RPC_URLS = [
 ];
 
 const ETHERSCAN_URL = "https://sepolia.etherscan.io";
+const BLOCKSCOUT_URL = "https://eth-sepolia.blockscout.com"; // lighter, faster explorer
 const GITHUB_URL = "https://github.com/CodingAryan2204/message_dapp";
 const FAUCET_URL = "https://cloud.google.com/application/web3/faucet/ethereum/sepolia";
 const METAMASK_URL = "https://metamask.io/download/";
@@ -324,6 +325,9 @@ function App() {
         <p className="links">
           <a href={`${ETHERSCAN_URL}/address/${CONTRACT_ADDRESS}`} target="_blank" rel="noreferrer">
             Contract on Etherscan
+          </a>
+          <a href={`${BLOCKSCOUT_URL}/address/${CONTRACT_ADDRESS}`} target="_blank" rel="noreferrer">
+            Contract on Blockscout
           </a>
           <a href={GITHUB_URL} target="_blank" rel="noreferrer">
             Source code on GitHub
